@@ -1,13 +1,11 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Animated ASCII server rack with a terminal profile summary" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Blinking ASCII cat beside Syahmi Ghafar’s DevOps profile" />
 </p>
 
-I'm **Syahmi Ghafar**, a Computer Science graduate in Selangor, Malaysia, pursuing roles in cloud engineering and cybersecurity.
+I'm **Syahmi Ghafar**, a Computer Science graduate in Malaysia focused on DevOps and cloud infrastructure.
 
-## What I focus on
+- **DevOps:** At Malaysia Airports, I ran functional tests and helped document security baselines.
+- **Web development:** I built and deployed a full-stack website for BWT-Service Malaysia using JavaScript, Python, and MySQL.
+- **On-device AI:** I built an Android app that uses TensorFlow Lite to recognize dishes and suggest recipes offline.
 
-- **Hardware:** building and troubleshooting PCs, from the chassis to the thermal paste.
-- **Networking:** rack layouts, cabling, and connectivity troubleshooting.
-- **Infrastructure:** virtual machines, cloud infrastructure, and system security.
-
-[LinkedIn](https://linkedin.com/in/muhammad-syahmi-abd-ghafar-41147a207/) · [Portfolio](https://github.com/syhmighfr?tab=repositories) · [Email](mailto:syahmighafar2000@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/syhmighfr/) · [Portfolio](https://github.com/syhmighfr?tab=repositories) · [Email](mailto:syhmighfr@gmail.com)
