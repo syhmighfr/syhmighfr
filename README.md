@@ -1,20 +1,13 @@
-# Hi, I'm Syahmi Ghafar 👋
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Animated ASCII server rack with a terminal profile summary" />
+</p>
 
-🎓 Computer Science graduate from Malaysia  
-💼 Aspiring Cloud Engineering / Cybersecurity / Tech Engineer
-🌏 Based in Selangor, Malaysia  
+I'm **Syahmi Ghafar**, a Computer Science graduate in Selangor, Malaysia, pursuing roles in cloud engineering and cybersecurity.
 
----
+## What I focus on
 
-## 🚀 About Me
+- **Hardware:** building and troubleshooting PCs, from the chassis to the thermal paste.
+- **Networking:** rack layouts, cabling, and connectivity troubleshooting.
+- **Infrastructure:** virtual machines, cloud infrastructure, and system security.
 
-Computer Science graduate, but if you hand me a choice between debugging code and cracking open a laptop chassis, I'm reaching for the screwdriver every time. I'm most at home where hardware, networking, and infrastructure meet racks, cabling, VMs, and the occasional thermal paste emergency
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-syahmi-abd-ghafar-41147a207/)
-[![Email](https://img.shields.io/badge/-Email-EA4335?logo=gmail&logoColor=white)](mailto:syahmighafar2000@gmail.com)
-
----
-
-*"Automate everything. Document everything. Break things in dev, not prod."*
+[LinkedIn](https://linkedin.com/in/muhammad-syahmi-abd-ghafar-41147a207/) · [Portfolio](https://github.com/syhmighfr?tab=repositories) · [Email](mailto:syahmighafar2000@gmail.com)
